@@ -1,0 +1,49 @@
+# Design Details skill + MCP
+
+Design and build website pages that look finished, not generated. The **skill** gives your AI a designer's process. The **MCP** lets it search and study sections from real, award-level websites in the [Design Details](https://designdetails.io) library before it builds.
+
+Use the skill on its own, or with the MCP for the strongest results.
+
+## The skill
+
+A step-by-step design process for AI agents: brief, references, directions, a plan for every section, build, then checks and designer review rounds.
+
+- **Claude Code and agents that read skills:** copy this folder into your skills folder, for example `.claude/skills/design-details/`.
+- **ChatGPT or any other chat AI:** give it `SKILL.md` and the files in `references/`, then your brief.
+
+Seven built-in art directions: Modern SaaS, Editorial, Swiss, Warm craft, Raw, Playful and Atmospheric. Pick one from the [art direction menu](references/flavours.md) or name it in your brief. For a software homepage, ask for **Modern SaaS**, for example: "Use Modern SaaS. Build a complete desktop homepage for this brief." See [Modern SaaS](references/modern-saas.md).
+
+## The MCP
+
+Connection address:
+
+```
+https://designdetails.io/api/mcp
+```
+
+- **Claude (claude.ai and the desktop app):** Settings → Connectors → Add custom connector, then paste the address.
+- **Claude Code:** `claude mcp add --transport http design-details https://designdetails.io/api/mcp`
+- **Cursor and other MCP clients:** add it as a remote (HTTP) MCP server with the address above.
+- **Clients without MCP:** use the read-only web form, for example
+  `https://designdetails.io/api/mcp?tool=search_sections&args={"query":"headline split around a photo"}`
+
+### Tools
+
+- `search_sections`: search the library by composition or by the job a section must do.
+- `get_section_preview`: the real screenshot of a section.
+- `get_section`, `get_section_design_md`, `get_section_build_blueprint`: notes and a layout study for one section.
+- `create_page_recipe`: ranked candidates for job sections such as pricing, booking or team.
+- `list_websites`, `get_website_design`, `list_section_taxonomy`: browse sites and section types.
+
+### Fair use
+
+Free to use, with limits per person: 100 tool calls a day and 50 an hour (about two full pages a day). Limits reset at midnight UTC.
+
+## Files
+
+- `SKILL.md`: the process
+- `references/`: art directions, build rules, review rounds, sample screens and how to use the MCP
+- `examples/`: approved example pages
+- `scripts/check-page.mjs`: a page checker that runs in a real browser (`npm i -D playwright && npx playwright install chromium`, then `node scripts/check-page.mjs page.html`)
+- `scripts/look-log.mjs`: records each page's look so the next one does not repeat it
+- `CREDITS.md`: open-source skills this one learned from
