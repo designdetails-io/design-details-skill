@@ -11,7 +11,7 @@ A step-by-step design process for AI agents: brief, references, directions, a pl
 - **Claude Code and agents that read skills:** copy this folder into your skills folder, for example `.claude/skills/design-details/`.
 - **ChatGPT or any other chat AI:** give it `SKILL.md` and the files in `references/`, then your brief.
 
-Seven built-in art directions: Modern SaaS, Editorial, Swiss, Warm craft, Raw, Playful and Atmospheric. Pick one from the [art direction menu](references/flavours.md) or name it in your brief. For a software homepage, ask for **Modern SaaS**, for example: "Use Modern SaaS. Build a complete desktop homepage for this brief." See [Modern SaaS](references/modern-saas.md).
+Seven built-in art directions: Modern SaaS, Editorial, Swiss, Warm craft, Raw, Playful and Atmospheric. Pick one from the [art direction menu](references/flavours.md) or name it in your brief. For a software homepage, ask for **Modern SaaS**, for example: "Use Modern SaaS. Build a complete desktop homepage for this brief." See [Modern SaaS](references/CD-modern-saas.md).
 
 ## The MCP
 
@@ -43,7 +43,6 @@ Free to use, with limits per person: 100 tool calls a day and 50 an hour (about 
 
 - `SKILL.md`: the process
 - `references/`: art directions, build rules, review rounds, sample screens and how to use the MCP
-- `examples/`: approved example pages
+- `examples/forma/`: the same HR software brief (Forma) built in each art direction, one page per direction
 - `scripts/check-page.mjs`: a page checker that runs in a real browser (`npm i -D playwright && npx playwright install chromium`, then `node scripts/check-page.mjs page.html`)
 - `scripts/look-log.mjs`: records each page's look so the next one does not repeat it
-- `CREDITS.md`: open-source skills this one learned from

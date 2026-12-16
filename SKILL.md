@@ -48,7 +48,7 @@ Use the [art direction menu](references/flavours.md) in step 1. Offer brief-rele
 
 ## Clean SaaS mode (safe ambition)
 
-For a safe or clean SaaS homepage, use the [Clean SaaS page recipe](references/clean-saas.md). Offer [Modern SaaS](references/modern-saas.md) alongside brief-relevant alternatives from the flavour menu. If the designer delegates, use Modern SaaS for a clean software brief. If they already chose, proceed. Use the recipe to check required content coverage. The art direction guides what leads the opening, how the product is shown and what the visitor sees next. Use a supplied art direction or brand treatment when specified.
+For a safe or clean SaaS homepage, use the [Clean SaaS page recipe](references/CD-clean-saas.md). Offer [Modern SaaS](references/CD-modern-saas.md) alongside brief-relevant alternatives from the flavour menu. If the designer delegates, use Modern SaaS for a clean software brief. If they already chose, proceed. Use the recipe to check required content coverage. The art direction guides what leads the opening, how the product is shown and what the visitor sees next. Use a supplied art direction or brand treatment when specified.
 
 An explicit “Modern SaaS” request selects this built-in direction. With no ambition specified, use Clean SaaS. With explicitly distinctive or extreme ambition, keep that ambition’s planning and review steps and use Modern SaaS as the selected flavour. Skip the flavour menu and draw once a direction is selected. Honour the requested number and scope of outputs: one complete page by default in Clean SaaS, multiple complete pages when requested, or studies only when requested. Retain fact checks, accessibility, the checker, blind reads and designer review.
 
@@ -56,7 +56,7 @@ For any built-in art direction, proceed with bundled guidance when MCP is unavai
 
 ## Run a selected direction before building
 
-For every page, open the selected direction guide before writing markup. For Modern SaaS use [Modern SaaS](references/modern-saas.md); for Editorial use [Editorial](references/editorial.md). Record the guide revision, the opening composition, the evidence that carries into the middle and the closing action. When comparing directions, run each independently against one content inventory and one fact sheet. Deliver a continuous page for each, including all supplied sections, interactions, pricing and footer. Keep study controls outside the page. After review, translate explicit reusable feedback into the relevant direction guide and test it on the affected page. Keep client-specific feedback with the project.
+For every page, open the selected direction guide before writing markup. For Modern SaaS use [Modern SaaS](references/CD-modern-saas.md); for Editorial use [Editorial](references/CD-editorial.md). Record the guide revision, the opening composition, the evidence that carries into the middle and the closing action. When comparing directions, run each independently against one content inventory and one fact sheet. Deliver a continuous page for each, including all supplied sections, interactions, pricing and footer. Keep study controls outside the page. After review, translate explicit reusable feedback into the relevant direction guide and test it on the affected page. Keep client-specific feedback with the project.
 
 For Swiss Modernist, Industrial Utility, Warm Craft, Quiet Luxury, Tactile 3D, Playful Graphic and Neo-Brutalist, read [seven creative directions](references/creative-directions.md) before composing. Default to distinctive ambition unless the brief requests safe or extreme. Make one consequential composition choice anchored in the material, with restraint elsewhere. Treat approved pages as locked comparison baselines until the designer requests changes to them.
 
@@ -241,4 +241,3 @@ Once the page is finished, record its look: `node scripts/look-log.mjs add desig
 - Never report something as checked that you did not see rendered.
 - Do not claim the page will convert better or beats another workflow.
 
-This skill borrows ideas from several open-source design skills; see [credits](CREDITS.md).

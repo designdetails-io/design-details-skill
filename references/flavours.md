@@ -2,7 +2,7 @@
 
 The flavour is the page's look: type, colour, how photos are treated, surfaces, corners and rules. The designer chooses it in step 1. It is never left to the model, because a model left alone dresses each business in its category's costume (dark serif for luxury, mono grids for tech, beige for wellness), and that is the first thing that makes a page feel generated.
 
-For software briefs, also offer [Modern SaaS](modern-saas.md) when appropriate. An explicit selection uses its bundled direction directly. Clean SaaS recommends it when the designer delegates the choice. Other briefs keep the flavour selection below.
+For software briefs, also offer [Modern SaaS](CD-modern-saas.md) when appropriate. An explicit selection uses its bundled direction directly. Clean SaaS recommends it when the designer delegates the choice. Other briefs keep the flavour selection below.
 
 Read the selected direction file before composing. For a blend, use the primary direction for structure and borrow one named quality from the secondary direction.
 
@@ -10,12 +10,12 @@ Read the selected direction file before composing. For a blend, use the primary 
 
 | Flavour | Type | Colour | Pictures | Surface |
 |---|---|---|---|---|
-| **[Editorial](editorial.md)** | a book or newspaper serif with one plain sans | paper white or one deep ground, ink, one strong accent | large, well-cropped photographs given whole columns | grid with clear columns, hairlines only where they separate |
-| **[Swiss](swiss.md)** | one grotesque in two or three weights | white and black with one primary colour | photos treated as flat blocks in the grid | strict grid, no shadows, no rounded corners |
-| **[Warm craft](warm-craft.md)** | a humanist serif or sans with character | paper tones with one earthy but saturated colour | real objects and hands, natural light, texture | soft edges, generous space, visible materials |
-| **[Raw](raw.md)** | a system or monospaced face, used big and plainly | loud flat blocks, high contrast | photos uncropped, as found | hard edges, visible structure, nothing polished |
-| **[Playful](playful.md)** | a rounded or quirky display face with a friendly sans | bright, several colours used with rules | illustration, cut-outs, stickers | rounded shapes, bouncy but controlled motion |
-| **[Atmospheric](atmospheric.md)** | a quiet sans or serif, small and confident | dark or deeply coloured grounds | cinematic photos or film, full bleed | few elements, lots of picture, slow motion |
+| **[Editorial](CD-editorial.md)** | a book or newspaper serif with one plain sans | paper white or one deep ground, ink, one strong accent | large, well-cropped photographs given whole columns | grid with clear columns, hairlines only where they separate |
+| **[Swiss](CD-swiss.md)** | one grotesque in two or three weights | white and black with one primary colour | photos treated as flat blocks in the grid | strict grid, no shadows, no rounded corners |
+| **[Warm craft](CD-warm-craft.md)** | a humanist serif or sans with character | paper tones with one earthy but saturated colour | real objects and hands, natural light, texture | soft edges, generous space, visible materials |
+| **[Raw](CD-raw.md)** | a system or monospaced face, used big and plainly | loud flat blocks, high contrast | photos uncropped, as found | hard edges, visible structure, nothing polished |
+| **[Playful](CD-playful.md)** | a rounded or quirky display face with a friendly sans | bright, several colours used with rules | illustration, cut-outs, stickers | rounded shapes, bouncy but controlled motion |
+| **[Atmospheric](CD-atmospheric.md)** | a quiet sans or serif, small and confident | dark or deeply coloured grounds | cinematic photos or film, full bleed | few elements, lots of picture, slow motion |
 
 ## Versions
 

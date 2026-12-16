@@ -3,7 +3,7 @@
 For safe ambition: a homepage a buyer trusts in five seconds, like the best plain SaaS sites. No concept, no diagrams, no tricks. Quality comes from finish, not from an idea. Build the product moments from `references/sample-screens.html`.
 
 ## Steps (replace steps 2 to 4 of the skill)
-1. Record the fact sheet and outstanding brief decisions. Use the direction selected in step 1. When the designer delegates a clean software brief, use [Modern SaaS](modern-saas.md).
+1. Record the fact sheet and outstanding brief decisions. Use the direction selected in step 1. When the designer delegates a clean software brief, use [Modern SaaS](CD-modern-saas.md).
 2. For standalone use, plan from the bundled direction, sample patterns and brief. When MCP is connected and requested or allowed, inspect two or three compatible references for proportions, spacing and imagery. Record which choices they informed.
 3. Build one complete page by default. When the designer requests several, apply the variation guidance in Modern SaaS and plan each complete page. Record type, palette, hero subject and later product moments for each.
 4. Then step 5 onwards of the skill: build, check, blind read, fact check, designer rounds.
