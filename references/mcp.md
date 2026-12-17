@@ -1,10 +1,10 @@
 # Design Details MCP
 
-The hosted server is `https://designdetails.io/api/mcp` (Streamable HTTP). Adding this skill does not connect it; the designer adds it as a remote MCP server in their AI client. Tool names may carry a client prefix.
+The hosted server is `https://designdetails.io/api/mcp` (Streamable HTTP). Adding this skill does not connect it; the designer adds it as a remote MCP server in their AI client, with a free key from designdetails.io/account (`Authorization: Bearer <key>`, or `?key=<key>` at the end of the address). Tool names may carry a client prefix.
 
-Clients that cannot use MCP can call the read-only GET form, for example `https://designdetails.io/api/mcp?tool=search_sections&args={"q":"editorial hero with large photo"}`. It returns image links, not images: open the link before treating a reference as seen.
+Clients that cannot use MCP can call the GET form with the key, for example `https://designdetails.io/api/mcp?key=<key>&tool=search_sections&args={"q":"editorial hero with large photo"}`. It returns image links, not images: open the link before treating a reference as seen.
 
-Usage is limited per visitor per hour and per day. A limit returns an error that says so; tell the designer rather than retrying in a loop.
+Without a valid key every tool answers with a message asking for one; pass it on to the designer. Usage is limited per key per hour and per day. A limit returns an error that says so; tell the designer rather than retrying in a loop.
 
 ## Which tool when
 

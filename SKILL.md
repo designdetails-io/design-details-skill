@@ -109,7 +109,7 @@ After the flavour is confirmed, record a page direction: audience, visitor objec
 
 For each candidate, inspect its image and assess its communication fit, content capacity, compatibility with the page direction, adjacent section rhythm and adaptation cost. Reject candidates that require a competing visual language or distort the content. Rank novelty only among suitable candidates. Use the existing MCP query fields to express the section job and relevant direction attributes; do not invent new API parameters.
 
-For other directions with no standalone route selected, if the MCP is not connected, say so, explain how to add `https://designdetails.io/api/mcp`, and ask whether to continue without references. Without it, do not claim reference-backed choices: skip the searches, use the flavour version's description as the look, and write the composition study for your own idea.
+For other directions with no standalone route selected, if the MCP is not connected, say so, explain how to add `https://designdetails.io/api/mcp` with a free key from designdetails.io/account, and ask whether to continue without references. Without it, do not claim reference-backed choices: skip the searches, use the flavour version's description as the look, and write the composition study for your own idea.
 
 With it connected, follow [the MCP guide](references/mcp.md). Search two ways:
 

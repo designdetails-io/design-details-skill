@@ -31,11 +31,17 @@ Connection address:
 https://designdetails.io/api/mcp
 ```
 
-- **Claude (claude.ai and the desktop app):** Settings → Connectors → Add custom connector, then paste the address.
-- **Claude Code:** `claude mcp add --transport http design-details https://designdetails.io/api/mcp`
-- **Cursor and other MCP clients:** add it as a remote (HTTP) MCP server with the address above.
-- **Clients without MCP:** use the read-only web form, for example
-  `https://designdetails.io/api/mcp?tool=search_sections&args={"query":"headline split around a photo"}`
+The MCP needs a free key. Sign in at [designdetails.io/account](https://designdetails.io/account), make a key, and
+copy it once; the account page also gives the exact line for each app. Below, `YOUR_KEY` stands for it.
+
+- **Claude (claude.ai and the desktop app):** Settings → Connectors → Add custom connector, then paste
+  `https://designdetails.io/api/mcp?key=YOUR_KEY`.
+- **ChatGPT:** add a custom connector with the same address, `https://designdetails.io/api/mcp?key=YOUR_KEY`.
+- **Claude Code:** `claude mcp add --transport http design-details https://designdetails.io/api/mcp --header "Authorization: Bearer YOUR_KEY"`
+- **Cursor and other MCP clients:** add a remote (HTTP) MCP server with the address above and the header
+  `Authorization: Bearer YOUR_KEY`.
+- **Clients without MCP:** use the web form with the key, for example
+  `https://designdetails.io/api/mcp?key=YOUR_KEY&tool=search_sections&args={"query":"headline split around a photo"}`
 
 ### Tools
 
