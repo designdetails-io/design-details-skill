@@ -4,6 +4,16 @@ Design and build website pages that look finished, not generated. The **skill** 
 
 Use the skill on its own, or with the MCP for the strongest results.
 
+## Use them together
+
+1. Connect the MCP (below) and add the skill to your AI.
+2. Give it your brief and name an art direction, for example: "Use the Design Details skill and MCP. Use Modern SaaS. Build a complete desktop homepage for this brief."
+3. The skill makes your AI search the MCP for references, look at the real screenshots, keep the strongest, and borrow their layouts, never a site's look. Then it builds, checks and reviews the page.
+
+Without the MCP, the skill still works from its built-in references. Without the skill, the MCP still answers any search; ask in plain words and name Design Details, for example: "Use Design Details to find three hero sections where the headline wraps around a photo, then build mine."
+
+More: [designdetails.io/mcp](https://designdetails.io/mcp)
+
 ## The skill
 
 A step-by-step design process for AI agents: brief, references, directions, a plan for every section, build, then checks and designer review rounds.
