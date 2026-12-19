@@ -40,7 +40,7 @@ Search two ways:
 
 Write queries from the section job and confirmed page direction. Reuse a query or source when appropriate; diversity is a tie-breaker, not a quota. Inspect enough candidates to establish fit; use up to `limit: 20` and vary wording when evidence is weak. Evaluate communication fit, content capacity, visual compatibility, neighbouring rhythm and adaptation cost before novelty.
 
-Each result is a short card (name, site, layout, builder's note, image); add `detail: "full"` for scores and match reasons when you need them.
+Each result is a short card (name, site and its address, layout, builder's note, image, and the page here); add `detail: "full"` for scores and match reasons when you need them. `strong` means the section also shows every detail the query names (a highlighted plan, a toggle, prices, a card count); `plausible` with a "not found" reason means it matches the type but lacks one.
 
 Avoid mood words alone ("modern", "premium"); they match everything. Results carry an evidence level:
 
@@ -49,6 +49,10 @@ Avoid mood words alone ("modern", "premium"); they match everything. Results car
 - `visual`: screenshot and site-level facts only.
 
 `weak_matches` means nothing fits closely; `no_match` means nothing came back. Try the structural problem in other words, or check `list_section_taxonomy`, before deciding a reference does not exist. If none fits after that, say the section is your own design.
+
+## Long answers
+
+Every answer stays under about 40,000 characters. `get_section_build_blueprint` and `get_website_design` return a short version first, with `parts` giving the size of what was left out. Ask for what you need with `part` (for the blueprint: `typographyEvidence`, `sectionComputedStyles`, `measurements`, `reconstruction`, `referenceSystem`, `implementationLayers`, `implementationPrompt`; for a website: `siteDesign`, `pages`, `sections`, `buildReadySections`, `designMarkdown`), or `part: "full"` for everything. `get_section_design_md` leaves out its build blueprint (`part: "blueprint"` returns it). Take the short version first and fetch only the part you will use.
 
 ## Reading a reference
 
