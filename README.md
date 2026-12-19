@@ -14,6 +14,16 @@ Without the MCP, the skill still works from its built-in references. Without the
 
 More: [designdetails.io/mcp](https://designdetails.io/mcp)
 
+## Same brief, three builds
+
+One brief: a shop for Good Heat, a small hot sauce maker. On its own, the AI drew cartoon bottles on a sunburst. Told to be creative, it set a drawn bottle on chillies. With the skill and the MCP, it started from real shop sites and set all three bottles on a laid table.
+
+| AI on its own | Told to be creative | Design Details skill + MCP |
+| :---: | :---: | :---: |
+| <a href="examples/good-heat/ai-alone.jpg"><img src="examples/good-heat/ai-alone.jpg" width="280" alt="Good Heat shop page built by an AI on its own"></a> | <a href="examples/good-heat/ai-creative.jpg"><img src="examples/good-heat/ai-creative.jpg" width="280" alt="Good Heat shop page built by an AI told to be creative"></a> | <a href="examples/good-heat/skill-mcp.jpg"><img src="examples/good-heat/skill-mcp.jpg" width="280" alt="Good Heat shop page built with the Design Details skill and MCP"></a> |
+
+Click a page to see it full size.
+
 ## The skill
 
 A step-by-step design process for AI agents: brief, references, directions, a plan for every section, build, then checks and designer review rounds.
