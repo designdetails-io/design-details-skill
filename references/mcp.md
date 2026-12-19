@@ -4,7 +4,7 @@ The hosted server is `https://designdetails.io/api/mcp` (Streamable HTTP). Addin
 
 Clients that cannot use MCP can call the GET form with the key, for example `https://designdetails.io/api/mcp?key=<key>&tool=search_sections&args={"q":"editorial hero with large photo"}`. It returns image links, not images: open the link before treating a reference as seen.
 
-Without a valid key every tool answers with a message asking for one; pass it on to the designer. Usage is limited per key per hour and per day. A limit returns an error that says so; tell the designer rather than retrying in a loop.
+Without a valid key every tool answers with a message asking for one; pass it on to the designer. Usage is limited per key per hour and per week. A limit returns an error that says so; tell the designer rather than retrying in a loop.
 
 ## Which tool when
 

@@ -18,7 +18,13 @@ More: [designdetails.io/mcp](https://designdetails.io/mcp)
 
 A step-by-step design process for AI agents: brief, references, directions, a plan for every section, build, then checks and designer review rounds.
 
-- **Claude Code and agents that read skills:** copy this folder into your skills folder, for example `.claude/skills/design-details/`.
+- **Claude Code and agents that read skills:** clone this repository into your skills folder:
+
+  ```
+  git clone https://github.com/designdetails-io/design-details-skill ~/.claude/skills/design-details
+  ```
+
+  Or copy this folder there by hand.
 - **ChatGPT or any other chat AI:** give it `SKILL.md` and the files in `references/`, then your brief.
 
 Seven built-in art directions: Modern SaaS, Editorial, Swiss, Warm craft, Raw, Playful and Atmospheric. Pick one from the [art direction menu](references/flavours.md) or name it in your brief. For a software homepage, ask for **Modern SaaS**, for example: "Use Modern SaaS. Build a complete desktop homepage for this brief." See [Modern SaaS](references/CD-modern-saas.md).
@@ -50,10 +56,12 @@ copy it once; the account page also gives the exact line for each app. Below, `Y
 - `get_section`, `get_section_design_md`, `get_section_build_blueprint`: notes and a layout study for one section.
 - `create_page_recipe`: ranked candidates for job sections such as pricing, booking or team.
 - `list_websites`, `get_website_design`, `list_section_taxonomy`: browse sites and section types.
+- `list_boards`, `get_board`: your own project boards, from the account the key belongs to.
+- `list_saved`, `save`: your saved designs. `save` adds a website or a section to your account, or removes it.
 
 ### Fair use
 
-Free to use, with limits per person: 100 tool calls a day and 50 an hour (about two full pages a day). Limits reset at midnight UTC.
+Free to use, with limits per key: 100 tool calls a week and 50 an hour (about two full sites). The week resets on Monday at midnight UTC.
 
 ## Files
 
