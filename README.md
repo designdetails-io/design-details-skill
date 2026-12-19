@@ -63,6 +63,10 @@ copy it once; the account page also gives the exact line for each app. Below, `Y
 
 Free to use, with limits per key: 100 tool calls a week and 50 an hour (about two full sites). The week resets on Monday at midnight UTC.
 
+## License
+
+MIT. See [LICENSE](LICENSE).
+
 ## Files
 
 - `SKILL.md`: the process
