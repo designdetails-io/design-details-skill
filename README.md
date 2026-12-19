@@ -18,11 +18,12 @@ More: [designdetails.io/mcp](https://designdetails.io/mcp)
 
 One brief: a shop for Good Heat, a small hot sauce maker. On its own, the AI drew cartoon bottles on a sunburst. Told to be creative, it set a drawn bottle on chillies. With the skill and the MCP, it started from real shop sites and set all three bottles on a laid table.
 
-| AI on its own | Told to be creative | Design Details skill + MCP |
-| :---: | :---: | :---: |
-| <a href="examples/good-heat/ai-alone.jpg"><img src="examples/good-heat/ai-alone.jpg" width="280" alt="Good Heat shop page built by an AI on its own"></a> | <a href="examples/good-heat/ai-creative.jpg"><img src="examples/good-heat/ai-creative.jpg" width="280" alt="Good Heat shop page built by an AI told to be creative"></a> | <a href="examples/good-heat/skill-mcp.jpg"><img src="examples/good-heat/skill-mcp.jpg" width="280" alt="Good Heat shop page built with the Design Details skill and MCP"></a> |
+<table>
+<tr><th>AI on its own</th><th>Told to be creative</th><th>Design Details skill + MCP</th></tr>
+<tr><td valign="top" align="center"><a href="examples/good-heat/ai-alone.jpg"><img src="examples/good-heat/ai-alone.jpg" width="280" alt="Good Heat shop page built by an AI on its own"></a></td><td valign="top" align="center"><a href="examples/good-heat/ai-creative.jpg"><img src="examples/good-heat/ai-creative.jpg" width="280" alt="Good Heat shop page built by an AI told to be creative"></a></td><td valign="top" align="center"><a href="examples/good-heat/skill-mcp.jpg"><img src="examples/good-heat/skill-mcp.jpg" width="280" alt="Good Heat shop page built with the Design Details skill and MCP"></a></td></tr>
+</table>
 
-Click a page to see it full size.
+Click a page to see it full size. [Start from the same brief as a board](https://designdetails.io/board?template=shop): the Online shop template opens ready to edit.
 
 ## The skill
 
